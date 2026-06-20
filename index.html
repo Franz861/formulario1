@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Animado</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+
+            background-image: url("fondo12.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contenedor{
+            background: rgba(255,255,255,0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            width: 400px;
+        }
+
+        .grupo{
+            margin-bottom: 15px;
+        }
+
+        .grupo input{
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>📋 Formulario de Registro</h2>
+
+        <form id="formulario">
+            <div class="grupo">
+                <input type="text" id="nombre" required>
+                <label>Nombre Completo</label>
+            </div>
+
+            <div class="grupo">
+                <input type="email" id="correo" required>
+                <label>Correo Electrónico</label>
+            </div>
+
+            <div class="grupo">
+                <input type="text" id="telefono" maxlength="9" required>
+                <label>Teléfono (9 dígitos)</label>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="mensaje"></p>
+    </div>
+
+</body>
+</html>
